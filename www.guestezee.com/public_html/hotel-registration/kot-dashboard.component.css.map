@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/kot-dashboard/kot-dashboard.component.scss"],
+  "sourcesContent": [".kot-dashboard-shell {\n  background-color: #f0f3f5;\n  min-height: calc(100vh - 80px);\n  width: 98%;\n  margin: 0 auto;\n  padding: 20px 22px 28px;\n  box-shadow: none;\n  border-radius: 10px;\n  margin-top: 1%;\n}\n"],
+  "mappings": ";AAAA,CAAA;AACE,oBAAA;AACA,cAAA,KAAA,MAAA,EAAA;AACA,SAAA;AACA,UAAA,EAAA;AACA,WAAA,KAAA,KAAA;AACA,cAAA;AACA,iBAAA;AACA,cAAA;;",
+  "names": []
+}

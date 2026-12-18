@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/task-management/timeline/timeline-routing.module.ts", "src/app/task-management/timeline/timeline.module.ts"],
+  "sourcesContent": ["import {TimelineComponent } from './timeline.component';\r\nimport { NgModule } from '@angular/core';\r\nimport { RouterModule, Routes } from '@angular/router';\r\n\r\n\r\n\r\nconst routes: Routes = [\r\n  { path: 'timeline', component:TimelineComponent },\r\n  { path: 'timeline/:id', component:TimelineComponent }\r\n];\r\n\r\n@NgModule({\r\n  imports: [RouterModule.forChild(routes)],\r\n  exports: [RouterModule]\r\n})\r\nexport class TimelineRoutingModule { }", "import { NgModule } from '@angular/core';\r\nimport { CommonModule } from '@angular/common';\r\nimport { TimelineRoutingModule } from './timeline-routing.module';\r\n\r\n\r\n@NgModule({\r\n  declarations: [],\r\n  imports: [\r\n    CommonModule,\r\n    TimelineRoutingModule\r\n  ]\r\n})\r\nexport class TimelineModule { }"],
+  "mappings": ";;;;;;;;;;;;;;;;;;;AAMA,IAAM,SAAiB;EACrB,EAAE,MAAM,YAAY,WAAU,kBAAiB;EAC/C,EAAE,MAAM,gBAAgB,WAAU,kBAAiB;;AAO/C,IAAO,wBAAP,MAAO,uBAAqB;;qCAArB,wBAAqB;EAAA;wEAArB,uBAAqB,CAAA;4EAHtB,aAAa,SAAS,MAAM,GAC5B,YAAY,EAAA,CAAA;;;;ACDlB,IAAO,iBAAP,MAAO,gBAAc;;qCAAd,iBAAc;EAAA;wEAAd,gBAAc,CAAA;;IAJvB;IACA;EAAqB,EAAA,CAAA;;",
+  "names": []
+}

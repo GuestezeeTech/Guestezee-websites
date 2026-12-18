@@ -1,0 +1,1 @@
+import{N as e,w as o}from"./chunk-WWZAQ2MF.js";var i=class t{loading=new e;complete=new e;constructor(){}emitLoading(){this.loading.emit()}emitComplete(){this.complete.emit()}static \u0275fac=function(n){return new(n||t)};static \u0275prov=o({token:t,factory:t.\u0275fac,providedIn:"root"})};export{i as a};

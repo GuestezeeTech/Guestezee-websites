@@ -1,0 +1,1 @@
+function o(e){let t=e?.go_live;return t===!0||t==="true"||t===1}function r(e){if(o(e))return"approved";let t=String(e?.status||"");return t.toLowerCase()==="approved"?"approved-not-live":t}export{o as a,r as b};

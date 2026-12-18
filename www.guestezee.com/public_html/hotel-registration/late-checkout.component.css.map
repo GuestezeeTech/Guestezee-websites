@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/late-checkout/late-checkout.component.scss"],
+  "sourcesContent": ["body {\r\n    font-family: urbanist;\r\n}\r\n\r\n.centered-container {\r\n    background-color: white;\r\n    min-height: 100vh;\r\n    width: 98%;\r\n    margin: 0 auto;\r\n    padding: 20px;\r\n    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);\r\n    border-radius: 10px;\r\n    margin-top: 1%;\r\n}\r\n\r\n.guest-info {\r\n    font-weight: 500;\r\n    font-size: 15px;\r\n}\r\n\r\n.guest-info-details {\r\n    font-size: 14px;\r\n    color: #5E6366;\r\n    font-weight: 500;\r\n\r\n    span {\r\n        color: #181818;\r\n    }\r\n}\r\n\r\n.table {\r\n    th {\r\n        background-color: #EBEBEE;\r\n        color: #800020 !important;\r\n        border-bottom: none !important;\r\n        font-size: 14px;\r\n        padding: 1%;\r\n    }\r\n\r\n    td {\r\n        background-color: white !important;\r\n        font-weight: 500;\r\n        font-size: 13px;\r\n        padding: 1%;\r\n        border: none !important;\r\n    }\r\n}"],
+  "mappings": ";AAAA;AACI,eAAA;;AAGJ,CAAA;AACI,oBAAA;AACA,cAAA;AACA,SAAA;AACA,UAAA,EAAA;AACA,WAAA;AACA,cAAA,EAAA,IAAA,IAAA,KAAA,CAAA,EAAA,CAAA,EAAA,CAAA,EAAA;AACA,iBAAA;AACA,cAAA;;AAGJ,CAAA;AACI,eAAA;AACA,aAAA;;AAGJ,CAAA;AACI,aAAA;AACA,SAAA;AACA,eAAA;;AAEA,CALJ,mBAKI;AACI,SAAA;;AAKJ,CAAA,MAAA;AACI,oBAAA;AACA,SAAA;AACA,iBAAA;AACA,aAAA;AACA,WAAA;;AAGJ,CARA,MAQA;AACI,oBAAA;AACA,eAAA;AACA,aAAA;AACA,WAAA;AACA,UAAA;;",
+  "names": []
+}

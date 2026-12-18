@@ -1,0 +1,3 @@
+var t=new Map;function s(r){let o=localStorage.getItem("MemberId"),e=String(o||"").trim();if(!e||e==="undefined"||e==="null")return Promise.resolve("");if(!t.has(e)){let a=r.getCustomerByMemberId(e).then(n=>{let i=String(n?.property_details?.contact_details?.hotel_name||n?.office_details?.company_name||n?.name||"").trim();return i?`${i} (${e})`:e}).catch(()=>(t.delete(e),e));t.set(e,a)}return t.get(e)}function c(r){return String(r||"").replace(/\s*\([^)]*\)\s*$/,"").replace(/[^\w-]+/g,"_").replace(/_+/g,"_").replace(/^_|_$/g,"")}function l(r){return r?`"Hotel: ${r.replace(/"/g,'""')}"
+
+`:""}export{s as a,c as b,l as c};

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/shared/loader/loader.component.scss"],
+  "sourcesContent": ["\r\n#spinner {\r\n\t-webkit-animation: frames 1s infinite linear;\r\n\tanimation: frames 1s infinite linear;\r\n\tbackground: transparent;\r\n\tborder: 5px solid #FFF;\r\n\tborder-radius: 100%;\r\n\tborder-top-color: #5f5f5f;\r\n\twidth: 75px;\r\n    height: 75px;\r\n\topacity: .6;\r\n\tpadding: 0;\r\n\tposition: absolute;\r\n\tz-index: 999;\r\n}\r\n\r\n@keyframes frames {\r\n  0% {\r\n\t-webkit-transform: rotate(0deg);\r\n\ttransform: rotate(0deg);\r\n  }\r\n  100% {\r\n\t-webkit-transform: rotate(359deg);\r\n\ttransform: rotate(359deg);\r\n  }\r\n}\r\n\r\n#pause {\r\n\tdisplay: block;\r\n\tbackground:\r\n    rgba(0, 0, 0, 0.3)\r\n\t\tno-repeat\r\n\t\t0 0;\r\n\twidth: 100%;\r\n\theight: 100%;\r\n\tposition: fixed;\r\n\tbottom: 0;\r\n\tleft: 0;\r\n\tz-index: 1000;\r\n}\r\n"],
+  "mappings": ";AACA,CAAA;AACC,qBAAA,OAAA,GAAA,SAAA;AACA,aAAA,OAAA,GAAA,SAAA;AACA,cAAA;AACA,UAAA,IAAA,MAAA;AACA,iBAAA;AACA,oBAAA;AACA,SAAA;AACG,UAAA;AACH,WAAA;AACA,WAAA;AACA,YAAA;AACA,WAAA;;AAGD,WAbC;AAcC;AACD,uBAAA,OAAA;AACA,eAAA,OAAA;;AAEC;AACD,uBAAA,OAAA;AACA,eAAA,OAAA;;;AAID,CAAA;AACC,WAAA;AACA,cACG,KAAA,CAAA,EAAA,CAAA,EAAA,CAAA,EAAA,KAAA,UAAA,EAAA;AAGH,SAAA;AACA,UAAA;AACA,YAAA;AACA,UAAA;AACA,QAAA;AACA,WAAA;;",
+  "names": []
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/task-management/task-management.component.scss"],
+  "sourcesContent": ["body {\r\n    font-family: urbanist;\r\n}\r\n\r\n.centered-container {\r\n    background-color: white;\r\n    //   min-height: 100vh;\r\n    width: 98%;\r\n    margin: 0 auto;\r\n    padding: 20px 0;\r\n    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);\r\n    border-radius: 10px;\r\n    margin-top: 1%;\r\n}\r\n\r\n.tabContainer {\r\n    .tab {\r\n        margin-bottom: 0 !important;\r\n        font-weight: 600;\r\n        font-size: 15px;\r\n        padding: 4px 8px;\r\n    }\r\n}\r\n\r\n.tab-btn {\r\n    color: #1A1A1A;\r\n    border: none;\r\n    font-weight: 600;\r\n    font-size: 13px;\r\n}\r\n\r\n.tab-btn.active {\r\n    background-color: #800020 !important;\r\n    color: white !important;\r\n}\r\n\r\n.staff-modal {\r\n    h5,\r\n    p {\r\n        color: #1A1A1A;\r\n    }\r\n}"],
+  "mappings": ";AAAA;AACI,eAAA;;AAGJ,CAAA;AACI,oBAAA;AAEA,SAAA;AACA,UAAA,EAAA;AACA,WAAA,KAAA;AACA,cAAA,EAAA,IAAA,IAAA,KAAA,CAAA,EAAA,CAAA,EAAA,CAAA,EAAA;AACA,iBAAA;AACA,cAAA;;AAIA,CAAA,aAAA,CAAA;AACI,iBAAA;AACA,eAAA;AACA,aAAA;AACA,WAAA,IAAA;;AAIR,CAAA;AACI,SAAA;AACA,UAAA;AACA,eAAA;AACA,aAAA;;AAGJ,CAPA,OAOA,CAAA;AACI,oBAAA;AACA,SAAA;;AAIA,CAAA,YAAA;AAAA,CAAA,YAAA;AAEI,SAAA;;",
+  "names": []
+}

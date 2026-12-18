@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/report/report.component.scss"],
+  "sourcesContent": ["body {\r\n    font-family: urbanist;\r\n}\r\n\r\n.centered-container {\r\n    background-color: white;\r\n    min-height: 100vh;\r\n    width: 98%;\r\n    margin: 0 auto;\r\n    padding: 20px;\r\n    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);\r\n    border-radius: 10px;\r\n    margin-top: 1%;\r\n}\r\n\r\n.guest-info {\r\n    font-weight: 500;\r\n    font-size: 15px;\r\n}\r\n"],
+  "mappings": ";AAAA;AACI,eAAA;;AAGJ,CAAA;AACI,oBAAA;AACA,cAAA;AACA,SAAA;AACA,UAAA,EAAA;AACA,WAAA;AACA,cAAA,EAAA,IAAA,IAAA,KAAA,CAAA,EAAA,CAAA,EAAA,CAAA,EAAA;AACA,iBAAA;AACA,cAAA;;AAGJ,CAAA;AACI,eAAA;AACA,aAAA;;",
+  "names": []
+}

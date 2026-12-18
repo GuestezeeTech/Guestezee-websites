@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/report/report-routing.module.ts", "src/app/report/report.module.ts"],
+  "sourcesContent": ["import { ReportComponent } from './report.component';\r\nimport { NgModule } from '@angular/core';\r\nimport { RouterModule, Routes } from '@angular/router';\r\n\r\n\r\nconst routes: Routes = [{ path: 'report', component: ReportComponent }\r\n];\r\n\r\n@NgModule({\r\n  imports: [RouterModule.forChild(routes)],\r\n  exports: [RouterModule]\r\n})\r\nexport class ReportRoutingModule { }\r\n", "import { ReportRoutingModule } from './report-routing.module';\r\nimport { NgModule } from '@angular/core';\r\nimport { CommonModule } from '@angular/common';\r\n\r\n\r\n\r\n@NgModule({\r\n    declarations: [],\r\n    imports: [\r\n        CommonModule,\r\n        ReportRoutingModule\r\n    ]\r\n})\r\nexport class ReportModule { }\r\n"],
+  "mappings": ";;;;;;;;;;;;;;;;;AAKA,IAAM,SAAiB;EAAC,EAAE,MAAM,UAAU,WAAW,gBAAe;;AAO9D,IAAO,sBAAP,MAAO,qBAAmB;;qCAAnB,sBAAmB;EAAA;wEAAnB,qBAAmB,CAAA;4EAHpB,aAAa,SAAS,MAAM,GAC5B,YAAY,EAAA,CAAA;;;;ACGlB,IAAO,eAAP,MAAO,cAAY;;qCAAZ,eAAY;EAAA;wEAAZ,cAAY,CAAA;;IAJjB;IACA;EAAmB,EAAA,CAAA;;",
+  "names": []
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/shared/loader/loader.service.ts"],
+  "sourcesContent": ["import { Injectable, EventEmitter, Output } from '@angular/core';\r\n\r\n@Injectable({\r\n  providedIn: 'root'\r\n})\r\n\r\nexport class LoaderService {\r\n  @Output() loading = new EventEmitter();\r\n  @Output() complete = new EventEmitter();\r\n\r\n  constructor() { }\r\n\r\n  emitLoading():void{\r\n    this.loading.emit();\r\n    //console.log(\"inside loader\")\r\n  }\r\n\r\n  emitComplete():void{\r\n    this.complete.emit();\r\n  }\r\n}\r\n"],
+  "mappings": ";;;;;;AAMM,IAAO,gBAAP,MAAO,eAAa;EACd,UAAU,IAAI,aAAY;EAC1B,WAAW,IAAI,aAAY;EAErC,cAAA;EAAgB;EAEhB,cAAW;AACT,SAAK,QAAQ,KAAI;EAEnB;EAEA,eAAY;AACV,SAAK,SAAS,KAAI;EACpB;;qCAbW,gBAAa;EAAA;4EAAb,gBAAa,SAAb,eAAa,WAAA,YAHZ,OAAM,CAAA;;",
+  "names": []
+}

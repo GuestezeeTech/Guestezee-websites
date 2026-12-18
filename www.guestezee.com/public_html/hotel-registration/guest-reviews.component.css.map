@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/guest-reviews/guest-reviews.component.scss"],
+  "sourcesContent": [".centered-container {\r\n  background-color: white;\r\n  min-height: 100vh;\r\n  width: 98%;\r\n  margin: 0 auto;\r\n  padding: 20px;\r\n  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);\r\n  border-radius: 10px;\r\n  margin-top: 1%;\r\n}\r\n\r\n.guest-reviews {\r\n  border-left: 1px solid #dee2e6;\r\n  border-right: 1px solid #dee2e6;\r\n  border-collapse: collapse;\r\n  width: 100%;\r\n  margin-top: 1.5%;\r\n\r\n  tbody tr td {\r\n    background-color: white;\r\n    font-size: 13px;\r\n    font-weight: 500;\r\n    color: #181818;\r\n    padding: 1.2% 1% !important;\r\n  }\r\n\r\n  thead tr th {\r\n    color: #800020;\r\n    font-size: 14px;\r\n    border-bottom: none !important;\r\n    padding: 1.2% 1% !important;\r\n  }\r\n}\r\n"],
+  "mappings": ";AAAA,CAAA;AACE,oBAAA;AACA,cAAA;AACA,SAAA;AACA,UAAA,EAAA;AACA,WAAA;AACA,cAAA,EAAA,IAAA,IAAA,KAAA,CAAA,EAAA,CAAA,EAAA,CAAA,EAAA;AACA,iBAAA;AACA,cAAA;;AAGF,CAAA;AACE,eAAA,IAAA,MAAA;AACA,gBAAA,IAAA,MAAA;AACA,mBAAA;AACA,SAAA;AACA,cAAA;;AAEA,CAPF,cAOE,MAAA,GAAA;AACE,oBAAA;AACA,aAAA;AACA,eAAA;AACA,SAAA;AACA,WAAA,KAAA;;AAGF,CAfF,cAeE,MAAA,GAAA;AACE,SAAA;AACA,aAAA;AACA,iBAAA;AACA,WAAA,KAAA;;",
+  "names": []
+}
